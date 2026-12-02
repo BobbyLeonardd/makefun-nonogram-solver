@@ -209,7 +209,7 @@ function solve(p, budget) {
 const ids = readdirSync(IN).sort();
 const jobs = ids.map((id) => ({ id, p: parse(readFileSync(join(IN, id, 'puzzle.txt'), 'utf8')) }));
 jobs.sort((a, b) => a.p.w * a.p.h - b.p.w * b.p.h);
-const TOTAL = +(process.env.NG_WORK ?? 400000);
+const TOTAL = +(process.env.NG_WORK ?? 600000);
 const solved = {};
 for (let i = 0; i < jobs.length; i++) {
   const job = jobs[i];
